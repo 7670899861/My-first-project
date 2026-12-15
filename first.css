@@ -1,0 +1,29 @@
+.navbar {
+    background-color: #e39a11;
+    padding: 15px 10px;
+    border-radius: 5px;
+   font-size: 20px;
+   text-align: center;
+}
+.navbar a {
+    color: rgb(231, 224, 224);
+    text-decoration: none;
+    margin-right: 15px;
+}
+.navbar a:hover {
+    background-color: #171010;
+    border-radius: 25px;
+    padding: 10px 20px; 
+    font-size: 20px;
+}
+.navbar .logo {
+    padding: 10px 15px;
+    background-image: none;
+    background-size: 10px 15px; 
+    image-rendering: crisp-edges; 
+    shape-image-threshold: inherit;
+    
+}
+.container.navbar{
+   text-align: center;
+}

@@ -1,0 +1,22 @@
+.head{
+    text-align: center;
+    color: violet;
+}
+.tags{
+    text-align: center;
+    color: black;
+}
+.button{
+    color: blue;
+    padding:5px 10px ;
+    background-color: aqua;
+}
+.table,th,td{
+   
+        border: 3px solid black;
+        border-collapse: collapse;
+        text-align: center;
+        padding: 30px 15px;
+        margin: 30px;
+   
+}
